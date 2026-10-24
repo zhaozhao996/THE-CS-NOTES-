@@ -1,0 +1,26 @@
+{
+  "id": "conv-1782033676178-5rw1wiq5z",
+  "providerId": "claude",
+  "title": "Provide solution",
+  "titleGenerationStatus": "success",
+  "createdAt": 1782033676181,
+  "updatedAt": 1782035109692,
+  "lastResponseAt": 1782033883428,
+  "sessionId": "8311f826-b27d-4489-8d8f-cc11cd104b55",
+  "providerState": {
+    "providerSessionId": "8311f826-b27d-4489-8d8f-cc11cd104b55"
+  },
+  "externalContextPaths": [
+    "D:\\OneDrive\\桌面\\pdf"
+  ],
+  "usage": {
+    "model": "sonnet",
+    "inputTokens": 203,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 39680,
+    "contextWindow": 1000000,
+    "contextTokens": 39883,
+    "percentage": 4,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "e34c9d542731af1b",
+    "type": "split",
+    "children": [
+      {
+        "id": "fbc9260a8e2bfd9f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb43da01998097f0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CMC高等数学竞赛/真题与题解/竞赛技巧-进阶技巧合集.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "竞赛技巧-进阶技巧合集"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8d0f393813013584",
+    "type": "split",
+    "children": [
+      {
+        "id": "d12ce4b1ca3c2605",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "22cf17dae6936220",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "90ae4dd2e134be87",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "466a639dc7c39a3f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 288.16668701171875
+  },
+  "right": {
+    "id": "eec8a7a0cd40482c",
+    "type": "split",
+    "children": [
+      {
+        "id": "fedd8b6f2f695855",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f7dbc1a481d59a29",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CMC高等数学竞赛/讲义/04-不定积分.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "04-不定积分 的反向链接列表"
+            }
+          },
+          {
+            "id": "2ca28b76fc4f89ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CMC高等数学竞赛/讲义/04-不定积分.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "04-不定积分 的出链列表"
+            }
+          },
+          {
+            "id": "c5805ad5844f8e96",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c5af27fc75e19c51",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "0787c70d855e3c86",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CMC高等数学竞赛/讲义/04-不定积分.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "04-不定积分 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "eb43da01998097f0",
+  "lastOpenFiles": [
+    "CMC高等数学竞赛/真题与题解/竞赛技巧-中值定理证明专题.md",
+    "CMC高等数学竞赛/真题与题解/竞赛技巧-进阶技巧合集.md",
+    "CMC高等数学竞赛/真题与题解/竞赛技巧-极限计算专题.md",
+    "CMC高等数学竞赛/真题与题解/竞赛技巧-级数敛散性专题.md",
+    "CMC高等数学竞赛/真题与题解/竞赛技巧-积分不等式专题.md",
+    "CMC高等数学竞赛/讲义/02-导数与微分.md",
+    "CMC高等数学竞赛/讲义/03-微分中值定理与导数应用.md",
+    "CMC高等数学竞赛/讲义/01-函数与极限.md",
+    "CMC高等数学竞赛/讲义/04-不定积分.md",
+    "CMC高等数学竞赛/讲义/05-定积分.md",
+    "CMC高等数学竞赛/公式速查表.md",
+    "CMC高等数学竞赛/真题与题解/真题索引.md",
+    "CMC高等数学竞赛/真题与题解/2022-第十四届初赛真题与题解.md",
+    "CMC高等数学竞赛/真题与题解/2021-第十三届初赛真题与题解.md",
+    "CMC高等数学竞赛/真题与题解/2020-第十二届初赛真题与题解.md",
+    "Claude 测试笔记.md",
+    "Clash Verge Rev-Proton OpenVPN 配置与规则分流手册.md",
+    "蓝桥杯算法讲义/02-基础算法/03-排序算法.md",
+    "蓝桥杯算法讲义/02-基础算法/04-二分查找.md",
+    "蓝桥杯算法讲义/02-基础算法/06-贪心算法.md",
+    "蓝桥杯算法讲义/02-基础算法/02-枚举与模拟.md",
+    "蓝桥杯算法讲义/02-基础算法/05-递归与分治.md",
+    "蓝桥杯算法讲义/01-入门准备/12-STL快速入门.md",
+    "蓝桥杯算法讲义/02-基础算法/01-复杂度分析.md",
+    "蓝桥杯算法讲义/01-入门准备/11-指针与引用.md",
+    "蓝桥杯算法讲义/01-入门准备/09-字符串.md"
+  ]
+}
