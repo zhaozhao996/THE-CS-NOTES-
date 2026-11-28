@@ -1,5 +1,6 @@
 {
   "accentColor": "",
   "theme": "system",
-  "nativeMenus": true
+  "nativeMenus": true,
+  "showRibbon": true
 }
