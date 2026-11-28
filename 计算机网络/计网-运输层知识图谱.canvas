@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"gU","type":"group","label":"UDP · 无连接","x":-900,"y":160,"width":560,"height":760,"color":"5"},
+		{"id":"gT","type":"group","label":"TCP · 面向连接 · 可靠","x":-240,"y":160,"width":1560,"height":1120,"color":"1"},
+		{"id":"gX","type":"group","label":"配套","x":1400,"y":160,"width":460,"height":500,"color":"3"},
+		{"id":"title","type":"text","text":"# 运输层（传输层）· 知识图谱\n\n第5章 ｜ 进程到进程的端到端通信\n左：UDP 分支 ｜ 右：TCP 分支（按 ① → ⑨ 顺序读）","x":-900,"y":-400,"width":1500,"height":120,"color":"1"},
+		{"id":"f05","type":"file","file":"计算机网络/05-运输层.md","x":-240,"y":-210,"width":480,"height":300},
+		{"id":"tport","type":"text","text":"**复用 / 分用**\nIP 地址 + 端口号 = 套接字\n熟知 0~1023 ｜ 登记 1024~49151 ｜ 短暂 ≥49152","x":-900,"y":-210,"width":560,"height":130},
+		{"id":"tvs","type":"text","text":"**UDP vs TCP**\n报文边界 ↔ 字节流\n8B 首部 ↔ 20B 首部\n不可靠 ↔ 可靠（确认 + 重传 + 拥塞控制）","x":320,"y":-210,"width":520,"height":130},
+		{"id":"u1","type":"text","text":"**U① 8B 首部**\n源端口 / 目的端口 / 长度 / 检验和\n长度 = 首部 + 数据（最小值为 8）","x":-860,"y":210,"width":480,"height":120},
+		{"id":"u2","type":"text","text":"**U② 伪首部 12B**\n源 IP · 目的 IP · 全 0 · 协议 17 · UDP 长度\n只参与检验和计算，不随数据传送","x":-860,"y":350,"width":480,"height":120},
+		{"id":"u3","type":"text","text":"**U③ 面向报文**\n不拆分、不合并，保留应用层报文边界\n超 MTU 交给 IP 分片，丢一片整包报废","x":-860,"y":490,"width":480,"height":120},
+		{"id":"u4","type":"text","text":"**U④ 无拥塞控制**\n网络拥塞也照常发送\n实时音视频宁丢包、不延迟","x":-860,"y":630,"width":480,"height":120},
+		{"id":"u5","type":"text","text":"**U⑤ 典型应用**\nDNS · DHCP · TFTP · SNMP · VoIP\n支持一对一 / 一对多 / 多对多","x":-860,"y":770,"width":480,"height":120},
+		{"id":"h1","type":"text","text":"**① 首部 20B + 选项（≤40B）**\n序号 seq：本报文段数据第一个字节的编号\n确认号 ack：期望收到对方的下一个字节编号\n标志位：URG ACK PSH RST SYN FIN\n选项：MSS 1460 · 窗口扩大 · 时间戳 · SACK","x":-200,"y":210,"width":720,"height":180},
+		{"id":"h2","type":"text","text":"**② 可靠传输原理**\n停止等待：效率 = T_D /(T_D + RTT + T_A)\nGBN：累积确认，出错后其后全部重传\nSR：逐帧确认，只重传出错的帧\nTCP = 累积确认 + SACK 选项","x":560,"y":210,"width":720,"height":180},
+		{"id":"h3","type":"text","text":"**③ 滑动窗口（以字节为单位）**\nP1 已确认边界 ｜ P2 下一个可发 ｜ P3 窗口右沿\n发送窗口 = min(rwnd, cwnd)\n已发未确认的字节必须保留副本（重传用）","x":-200,"y":430,"width":720,"height":180},
+		{"id":"h4","type":"text","text":"**④ 流量控制**\n接收方用 rwnd 通告可用缓存，限制发送速率\n零窗口 → 启动持续计时器 + 零窗口探测\nNagle 算法 / 延迟确认（可用 TCP_NODELAY 关闭）","x":560,"y":430,"width":720,"height":180},
+		{"id":"h5","type":"text","text":"**⑤ 拥塞控制四算法**\n慢开始：cwnd 每 RTT 翻倍，至 ssthresh 转拥塞避免\n拥塞避免：每 RTT 加 1（线性增长）\n快重传：收到 3 个重复 ACK 立即重传，不等超时\n快恢复：ssthresh = cwnd/2，cwnd = ssthresh","x":-200,"y":650,"width":720,"height":190},
+		{"id":"h6","type":"text","text":"**⑥ 连接管理**\n三次握手：SYN(x) → SYN+ACK(y, x+1) → ACK(y+1)\n四次挥手：FIN → ACK → FIN → ACK（全双工分别关闭）\nTIME_WAIT = 2MSL：保证最后 ACK 到达 + 清除残留报文","x":560,"y":650,"width":720,"height":190},
+		{"id":"h7","type":"text","text":"**⑦ 状态机 11 态**\nLISTEN / SYN_SENT / SYN_RCVD / ESTABLISHED\nFIN_WAIT_1 / FIN_WAIT_2 / CLOSE_WAIT / CLOSING / LAST_ACK / TIME_WAIT\n排障：TIME_WAIT 多 = 短连接；CLOSE_WAIT 多 = 应用忘 close()；SYN_RCVD 多 = SYN Flood","x":-200,"y":880,"width":720,"height":150},
+		{"id":"h8","type":"text","text":"**⑧ 本章计算**\n吞吐量 ≤ 窗口 / RTT（窗口受限时）\nRTO = SRTT + 4 · RTTVAR（Karn 算法）\ncwnd 随轮次变化曲线（408 必画）","x":560,"y":880,"width":720,"height":150},
+		{"id":"h9","type":"text","text":"**⑨ 408 必背四条**\n· 超时 → ssthresh = cwnd/2、cwnd = 1（回到慢开始）\n· 3 个重复 ACK → ssthresh = cwnd/2、cwnd = ssthresh（快恢复，不回到 1）\n· 确认号 = 期望收到的下一个字节，不是最后收到的字节\n· 窗口扩大因子：BDP 超过 64KB 时才需要，因子 = ⌈BDP / 64KB⌉","x":-200,"y":1070,"width":1480,"height":180,"color":"3"},
+		{"id":"x1","type":"text","text":"**速查表**\n[[计网-速查-协议端口与首部总表]]\n端口 / 首部 / PDU / 设备 一页查","x":1420,"y":210,"width":420,"height":110},
+		{"id":"x2","type":"text","text":"**图解**\n[[计网-图解-封装与TCP状态机]]\n封装 · 三次握手 · 四次挥手 · 状态迁移","x":1420,"y":350,"width":420,"height":130},
+		{"id":"x3","type":"text","text":"**计算题专项**\n[[计网-计算题专项-30题]]\n30 题含详解，运输层占 5 题","x":1420,"y":510,"width":420,"height":110}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"f05","fromSide":"left","toNode":"gU","toSide":"top","label":"无连接分支"},
+		{"id":"e2","fromNode":"f05","fromSide":"right","toNode":"gT","toSide":"top","label":"面向连接分支"},
+		{"id":"e3","fromNode":"gT","fromSide":"right","toNode":"gX","toSide":"left","label":"延伸阅读"}
+	]
+}
