@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/12-专题-图解-遍历与关键路径.md",
+                "file": "操作系统/00-操作系统-总览.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12-专题-图解-遍历与关键路径"
+              "title": "00-操作系统-总览"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "数据结构/12-专题-图解-遍历与关键路径.md",
+                "file": "操作系统/00-操作系统-总览.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,7 +171,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,9 +189,9 @@
   },
   "active": "cfcf24e934a9a027",
   "lastOpenFiles": [
+    "数据结构/12-专题-图解-遍历与关键路径.md",
     "数据结构/数据结构-知识图谱.canvas",
     "操作系统/00-操作系统-总览.md",
-    "数据结构/12-专题-图解-遍历与关键路径.md",
     "数据结构/11-专题-速查总表.md",
     "数据结构/10-专题-计算题专项.md",
     "数据结构/09-专题-算法题模板.md",
