@@ -12,7 +12,7 @@
 		{"id":"c22","type":"text","text":"**谓词与产生式**\n一阶谓词逻辑（量词）\nIF 条件 THEN 结论","x":-620,"y":300,"width":420,"height":150},
 		{"id":"g3","type":"group","label":"","x":-1500,"y":520,"width":1700,"height":300,"color":"3"},
 		{"id":"c30","type":"text","text":"**③ 第3章 搜索策略**\n[[03-搜索策略|搜索策略]]\n盲目 · 启发式 · 博弈","x":-1460,"y":640,"width":340,"height":150},
-		{"id":"c31","type":"text","text":"**盲目 vs 启发式**\nBFS 队列 / DFS 栈 / 一致代价 g\nA* f=g+h，可采纳保最优","x":-1080,"y":640,"width":420,"height":150},
+		{"id":"c31","type":"text","text":"**盲目 vs 启发式**\nBFS 队列 / DFS 栈 / 一致代价 g\nA\\* f=g+h，可采纳保最优","x":-1080,"y":640,"width":420,"height":150},
 		{"id":"c32","type":"text","text":"**博弈与 α-β 剪枝**\n极小极大：MAX 取大 / MIN 取小\nβ≤α 剪枝，不改根值","x":-620,"y":640,"width":420,"height":150},
 		{"id":"g4","type":"group","label":"","x":-1500,"y":860,"width":1700,"height":300,"color":"4"},
 		{"id":"c40","type":"text","text":"**④ 第4章 逻辑推理与归结**\n[[04-逻辑推理与归结|逻辑推理]]\n子句集化 · 合一 · 归结","x":-1460,"y":980,"width":340,"height":150},
